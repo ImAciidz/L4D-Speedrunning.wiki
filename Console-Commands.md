@@ -34,6 +34,7 @@ To add these: Right click your game in Steam>Select Properties>General>put these
 **+exec Random_CFG_Here** - Launch the game with whatever .cfg you want (the file must be located in your \cfg folder)
 
 Console Basics
+
 To bind keys, use: bind “key” “action” - for example, bind c noclip - Now, if you press C, it will turn noclip on. Press it again to turn it off. 
 
 Use quotes for commands with spaces in them, ie: bind e “kick rochelle” instead of:
