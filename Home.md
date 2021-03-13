@@ -8,4 +8,4 @@ This wiki will cover all sorts of information that you need to get into speedrun
 * [Left 4 Dead 1](speedrun.com/l4d1)
 * [Left 4 Dead 2 Category Extensions](speedrun.com/l4d2_ce)
 
-## Old Version Table (link)
+## [Old Version Table](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Console-Commands)
