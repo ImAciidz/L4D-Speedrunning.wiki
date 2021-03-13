@@ -1,5 +1,11 @@
-# Welcome to the L4D-Speedrunning wiki!
+# Welcome to the L4D Speedrunning wiki!
 
-Test!
+This wiki will cover all sorts of information that you need to get into speedrunning the game. It will be a constant work in progress until I deem it to be somewhat finished.
 
-#Test
+## Speedrun.com Leaderboard Links
+
+* [Left 4 Dead 2](speedrun.com/l4d2)
+* [Left 4 Dead 1](speedrun.com/l4d1)
+* [Left 4 Dead 2 Category Extensions](speedrun.com/l4d2_ce)
+
+## Old Version Table (link)
