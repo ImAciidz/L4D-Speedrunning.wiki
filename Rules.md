@@ -38,6 +38,8 @@ A tutorial on how to calculate a without loads time manually is available in the
 # Banned Commands
 Console commands protected under "sv_cheats" are banned during the run as well as the following:
 
+z_difficulty
+
 changelevel -------------- December 27th 2016
 
 kick ----------------------- April 19th 2015
