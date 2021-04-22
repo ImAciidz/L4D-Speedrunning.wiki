@@ -5,7 +5,7 @@ Game audio must be clear enough to confirm that no addons or modifications were 
 
 **All co-op runs must be played on a local server** (via lobby or map command), and the submitted perspective must be of the host, or whoever loads first. Co-op runs can be completed with any number of 2, 3 or 4 players. Only players who were present at the start of the run and completed at least one whole campaign can be credited in the record.
 
-It is highly recommended to capture your mouse cursor for accurate load removal. Alternatively, you can accept a slight time loss by leaving the red "4" loading icon in the upper-right unobstructed instead.
+You must keep the red "4" loading icon in the top right unobstructed during loading screens, and should capture the mouse cursor for accurate load removal.
 
 It is highly recommended for any runners on PC to use LiveSplit and the included autosplitter. It can be enabled by right-clicking in Livesplit, clicking “Edit Splits”, and clicking “Activate”, however it is not required for your run to be verified.
 
@@ -27,7 +27,7 @@ Run time starts when any element of your HUD appears in the first map.
 
 Ends on the last frame any element of your HUD can be seen during the escape in the final map.
 
-Entering the rescue during the finale of each campaign must fade to a completely black screen (no HUD elements) to count as completed, when the finale cutscene begins.
+Entering the rescue during the finale of each campaign must fade to a completely black screen (no HUD elements) to count as completed.
 
 For runs starting on No Mercy, time starts when you enter first-person view.
 
