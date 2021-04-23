@@ -2,7 +2,7 @@
 
 |      Version     |      Release Date     |                    Usage                   |
 |:----------------:|:---------------------:|:------------------------------------------:|
-|      1.0.0.5     |     November 2009     | Original Campaigns Solo/Co-Op, Speedglitch |
+|      1.0.0.5     |     November 2008     | Original Campaigns Solo/Co-Op, Speedglitch |
 | 1.0.3.8 (Newest) |    November 1 2018    |          All Campaigns Solo/Co-Op          |
 
 # L4D2 Versions Relevant for Speedrunning
