@@ -12,7 +12,7 @@ A campaign cycler is used to vote to the next campaign in a multi-campaign run.
 The basic idea is that you press a single key when you're about to enter the escape vehicle and a vote for the next campaign in your pre-determined order is created. With this, we are able to make tricks like bot kicking via the Dark Carnival finale persist into the next campaign, and it's also just the best way to change campaigns, as pausing/menuing is timed and it's cleaner than having each individual campaign bound to different keys.
 
 ## ``callvote`` command versus ``map`` command
-Depending on the category, you might use the ``map`` command in place of ``callvote`` for some (or all) of the campaigns. The reasons for this (and examples of it in the routing) will be explained below, along with cyclers that implement this.
+Depending on the category, you might use the ``map`` command in place of ``callvote`` for some (or all) of the campaigns. The reasons for this (and examples of it in the routing) is outlined below, and is explained in further detail on the campaign Routing page (linked here soon™).
 
 # How to install/use
 Once you've downloaded a cycler from below, navigate to your game installation folder and place it in the ``cfg`` folder: for L4D2 - ``Left 4 Dead 2\left4dead2\cfg`` - or for L4D1 - ``Left 4 Dead\left4dead\cfg``. If your version's base folder is named differently or capitalized differently, that is fine. Please don't ask in discord if that's okay, because it is. You will not have to create any folders for this, they will already exist. If they're not there, you're clearly not looking in the right place.
@@ -61,11 +61,9 @@ You can move the lines around so the numeric order remains, but it won't make a 
 
 If you already have the game open, just write ``exec Cycler`` in the console, replacing ``Cycler`` with the actual name of the file (the console can autofill for you if you press tab/arrow keys), or just exec autoexec again if you put the ``exec Cycler`` line in there.
 
-# Cycler Links
+# Cycler Links - L4D2
 
-## L4D2 Cyclers
-
-### Main Campaigns
+### **Main Campaigns**
 
 | Order 1       | Order 2       | Order 3       |
 |---------------|---------------|---------------|
@@ -74,10 +72,56 @@ If you already have the game open, just write ``exec Cycler`` in the console, re
 | Dead Center   | Dark Carnival | Dark Carnival |
 | Swamp Fever   | Hard Rain     | Hard Rain     |
 | Hard Rain     | The Parish    | The Parish    |
-| Download      |               |               |
 
-### All Campaigns Legacy
+Check out the [Routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) page to understand the differences between these orders, and help figure out which one is "best" for you (it's pretty important).
 
-### All Campaigns Newest
+Go to releases for downloads.
 
-## L4D1 Cyclers
+### **All Campaigns Legacy (13)**
+
+**READ**: These cyclers are intended for use on versions of the game where votes are limited in singleplayer, and realism is faster for the L4D1 finales (no longer the case after The Last Stand update). Unless you are specifically running this category, you should not bother with these cyclers for newest, as they will do you far more harm than good. Please read the [Routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) page about why we need to use some map commands for this category.
+
+| Order 1                                | Order 2                                | Order 3                                |
+|----------------------------------------|----------------------------------------|----------------------------------------|
+| The Passing                            | The Passing                            | Swamp Fever                            |
+| Dead Center (disconnect, menuing)      | Dead Center (disconnect, menuing)      | The Passing (disconnect, menuing)      |
+| Dark Carnival (map command to Realism) | Swamp Fever (map command)              | Dead Center (disconnect, menuing)      |
+| The Sacrifice (vote)                   | Dark Carnival (map command to Realism) | Dark Carnival (map command to Realism) |
+| Crash Course                           | The Sacrifice (vote)                   | The Sacrifice (vote)                   |
+| The Parish                             | Crash Course                           | Crash Course                           |
+| No Mercy                               | The Parish                             | The Parish                             |
+| Hard Rain                              | No Mercy                               | No Mercy                               |
+| Cold Stream                            | Hard Rain                              | Hard Rain                              |
+| Death Toll                             | Cold Stream                            | Cold Stream                            |
+| Blood Harvest                          | Death Toll                             | Death Toll                             |
+| Dead Air                               | Blood Harvest                          | Blood Harvest                          |
+| Swamp Fever (map command to Coop)      | Dead Air                               | Dead Air                               |
+
+For example, in order 1,  you would wait for the escape cutscene to trigger on The Passing 1 finale, and then hit the vote key, which will disconnect you and then you menu to singleplayer Dead Center. Same kind of logic applies to all of the other ones. Where it says (vote), you vote there and continue using votes to the end of the run (or unless otherwise stated). Again, check out [Routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) to understand *why* this is the way it is.
+
+Check releases for downloads.
+
+### **All Campaigns (14 - with The Last Stand)**
+
+For this category, the order can be whatever you want it to be. Dead Air is recommended as first or second due to skipping the Crane event on map 2 being a pretty large timesave, but also being fairly difficult to do. Check [Routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) for more information.
+
+| Order 1 (failzz 2:29:43) | Order 2 (Charlastik 2:29:xx choke) | Order 3 (Charlastik 2:38 FWR) |
+|--------------------------|------------------------------------|-------------------------------|
+| The Passing              | Dead Air                           | The Passing                   |
+| Dead Air                 | The Passing                        | No Mercy                      |
+| Dead Center              | Dead Center                        | The Sacrifice                 |
+| The Parish               | The Parish                         | Dead Center                   |
+| Cold Stream              | Cold Stream                        | Dark Carnival                 |
+| Crash Course             | Crash Course                       | The Last Stand                |
+| Dark Carnival            | Dark Carnival                      | The Parish                    |
+| No Mercy                 | No Mercy                           | Swamp Fever                   |
+| Hard Rain                | Hard Rain                          | Crash Course                  |
+| Swamp Fever              | Swamp Fever                        | Hard Rain                     |
+| Death Toll               | Death Toll                         | Cold Stream                   |
+| The Sacrifice            | The Sacrifice                      | Death Toll                    |
+| Blood Harvest            | Blood Harvest                      | Blood Harvest                 |
+| The Last Stand           | The Last Stand                     | Dead Air                      |
+
+Check releases for downloads.
+
+# Cycler Links - L4D1
