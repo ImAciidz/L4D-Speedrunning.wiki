@@ -14,7 +14,7 @@ The basic idea is that you press a single key when you're about to enter the esc
 **If you accidentally vote too early and the finale cutscene is not triggered, the run is invalid.**
 
 ## ``callvote`` command versus ``map`` command
-Depending on the category, you might use the ``map`` command in place of ``callvote`` for some (or all) of the campaigns. The reasons for this (and examples of it in the routing) are outlined below, and is explained in further detail on the campaign Routing page (linked here soon™).
+Depending on the category, you might use the ``map`` command in place of ``callvote`` for some (or all) of the campaigns. The reasons for this (and examples of it in the routing) are outlined below, and is explained in further detail on the campaign [Routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) page.
 
 **When using a map command to change campaigns, make sure it happens after the finale cutscene is triggered (all HUD elements disappear), or you will invalidate the run as the campaign won't count as completed if you do it before.**
 
@@ -129,3 +129,5 @@ For this category, the order can be whatever you want it to be. Dead Air is reco
 Check releases for downloads.
 
 # Cycler Links - L4D1
+
+WIP
