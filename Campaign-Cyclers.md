@@ -2,17 +2,21 @@
 
 [VIDEO TUTORIAL IF YOU'RE CONFUSED](https://youtu.be/B_vcKiqrufQ)
 
-This page should cover everything in the video, plus more. If you're confused about something, ask in [the Discord](https://discord.com/invite/JAUCEJmm2H).
+This page should cover everything in the video, plus more. If you're confused about something, ask in [the speedrunning Discord](https://discord.com/invite/JAUCEJmm2H).
 
 Downloads are at the bottom of the page.
 
 # What is a campaign cycler?
 A campaign cycler is used to vote to the next campaign in a multi-campaign run. 
 
-The basic idea is that you press a single key when you're about to enter the escape vehicle and a vote for the next campaign in your pre-determined order is created. With this, we are able to make tricks like bot kicking via the Dark Carnival finale persist into the next campaign, and it's also just the best way to change campaigns, as pausing/menuing is timed and it's cleaner than having each individual campaign bound to different keys.
+The basic idea is that you press a single key when you're about to enter the escape vehicle and a vote to change to the next campaign in your pre-determined order is created. With this, we are able to make tricks like bot kicking via the Dark Carnival finale persist into the other campaigns in the run, and it's also just the best way to change campaigns (in most cases), as pausing/menuing is timed and it's cleaner than having each individual campaign bound to different keys.
+
+**If you accidentally vote too early and the finale cutscene is not triggered, the run is invalid.**
 
 ## ``callvote`` command versus ``map`` command
 Depending on the category, you might use the ``map`` command in place of ``callvote`` for some (or all) of the campaigns. The reasons for this (and examples of it in the routing) is outlined below, and is explained in further detail on the campaign Routing page (linked here soon™).
+
+**When using a map command to change campaigns, make sure it happens after the finale cutscene is triggered (all HUD elements disappear), or you will invalidate the run as the campaign won't count as completed if you do it before.**
 
 # How to install/use
 Once you've downloaded a cycler from below, navigate to your game installation folder and place it in the ``cfg`` folder: for L4D2 - ``Left 4 Dead 2\left4dead2\cfg`` - or for L4D1 - ``Left 4 Dead\left4dead\cfg``. If your version's base folder is named differently or capitalized differently, that is fine. Please don't ask in discord if that's okay, because it is. You will not have to create any folders for this, they will already exist. If they're not there, you're clearly not looking in the right place.
@@ -24,9 +28,9 @@ If you haven't already, create a file called ``autoexec.cfg`` (MAKE SURE FILE EX
 Open the cycler you downloaded in a text editor and scroll to the bottom. At the bare minimum, you need to bind the first two aliases listed.
  1. The first alias votes for the next campaign, and then advances the cycler so the vote for the campaign after is ready. 
  2. The second alias votes for the campaign you start the run on, and sets the vote key back to the second campaign (**this is for resetting a run**). 
- 3. The last two aliases are for if you want to move a step forward or backward in the vote arrangement, so that you can go out of order or correct a mistake.
+ 3. The last two aliases are for if you want to move a step forward or backward in the vote arrangement, so that you can go out of order or correct a mistake. **It is strongly recommended you bind these as well so that you can't kill your run like this.**
 
-**To bind these actions to a key**, simply remove the // in front of the line, and replace YOURKEYHERE with a key of choice. For the vote alias (1st one), pick something that is accessible but not something you're going to accidentally hit. For the reset bind, pick something that is impossible to accidentally hit. For the other two, you should also pick something you're not gonna accidentally hit, in case you don't notice that you did. 
+**To bind these actions to a key**, simply remove the // in front of the line, and replace YOURKEYHERE with a key of choice. For the vote alias (1st one), pick something that is accessible but not something you're going to accidentally hit. For the reset bind, pick something that is impossible to accidentally hit. For the last two, you should also pick something you're not going accidentally hit. 
 
 If you vote to the wrong campaign, just vote again until you're on the correct one (or play and ruin the golds on your splits, your choice.)
 
@@ -55,9 +59,9 @@ alias Campaign05 HardRain;		alias Campaign05Say "say Hard Rain selected"
 alias Campaign04 SwampFever;	alias Campaign04Say "say Swamp Fever selected"
 ```
 
-Do not touch the other aliases with numbers in the name, they need to stay the same. Make sure to save the file afterward. 
+Do not touch the other aliases with numbers in the name (like ``Campaign01Next`` and such, below the ones shown in the code block), they need to stay the same. Make sure to save the file afterward. 
 
-You can move the lines around so the numeric order remains, but it won't make a difference functionality wise. 
+You can move the lines around so the numeric order is restored, but it won't make a difference functionality wise.
 
 If you already have the game open, just write ``exec Cycler`` in the console, replacing ``Cycler`` with the actual name of the file (the console can autofill for you if you press tab/arrow keys), or just exec autoexec again if you put the ``exec Cycler`` line in there.
 
@@ -75,7 +79,7 @@ If you already have the game open, just write ``exec Cycler`` in the console, re
 
 Check out the [Routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) page to understand the differences between these orders, and help figure out which one is "best" for you (it's pretty important).
 
-Go to releases for downloads.
+Check releases for downloads.
 
 ### **All Campaigns Legacy (13)**
 
@@ -103,7 +107,7 @@ Check releases for downloads.
 
 ### **All Campaigns (14 - with The Last Stand)**
 
-For this category, the order can be whatever you want it to be. Dead Air is recommended as first or second due to skipping the Crane event on map 2 being a pretty large timesave, but also being fairly difficult to do. Check [Routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) for more information.
+For this category, the order can be whatever you want it to be. Dead Air is recommended as first or second due to skipping the Crane event on map 2 being a pretty large timesave, but also being fairly difficult to do. Check [Routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) for deeper explanations and more information.
 
 | Order 1 (failzz 2:29:43) | Order 2 (Charlastik 2:29:xx choke) | Order 3 (Charlastik 2:38 FWR) |
 |--------------------------|------------------------------------|-------------------------------|
