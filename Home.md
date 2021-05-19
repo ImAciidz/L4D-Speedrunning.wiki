@@ -4,8 +4,8 @@ This wiki will cover all sorts of information that you need to get into speedrun
 
 ## Speedrun.com Leaderboard Links
 
-* [Left 4 Dead 2](speedrun.com/l4d2)
-* [Left 4 Dead 1](speedrun.com/l4d1)
-* [Left 4 Dead 2 Category Extensions](speedrun.com/l4d2_ce)
+* [Left 4 Dead 2](https://www.speedrun.com/l4d2)
+* [Left 4 Dead 1](https://www.speedrun.com/l4d1)
+* [Left 4 Dead 2 Category Extensions](https://www.speedrun.com/l4d2_ce)
 
 ## [Old Version Table](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Old-Versions)
