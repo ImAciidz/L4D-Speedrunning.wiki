@@ -117,7 +117,7 @@ No matter what, Sacrifice is a must for first campaign for two reasons: the map 
 
 For map 1, in order to go as fast as possible, you want to down the bots immediately and hope for a good autoshotgun spawn to kill the tank with. If you don't get this, or if you just get unlucky with common spawns during the tank fight, it's a guaranteed reset.
 
-Even when you get out of map 1 with good pace, the finale is still a joke. The strat/skip is exact same as you would do on old versions of L4D2, except common jumps are a total joke on L4D1 and are nie-impossible to get a boost high enough to do the skip, especially without a pipe bomb. For these reasons, if your intention is to go as fast as possible, you should put Sacrifice first.
+Even when you get out of map 1 with good pace, the finale is still a joke. The strat/skip is exact same as you would do on old versions of L4D2, except common jumps are a total joke on L4D1 and are nearly impossible to get a boost high enough to do the skip (consistently, at least), especially without a pipe bomb. For these reasons, if your intention is to go as fast as possible, you should put Sacrifice first.
 
 After that, it's mostly a matter of preference and what you find to be more difficult for yourself. It's worth noting that Dead Air is nowhere near as "free" as it is on 1.0.0.5, because you cannot skip the Crane event unless you hit the hop line, and you also need to play out the entirety of the map 3 event.
 
