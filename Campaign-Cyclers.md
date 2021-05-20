@@ -132,7 +132,7 @@ Check releases for downloads.
 
 # Cycler Links - L4D1
 
-## Original Campaigns
+### Original Campaigns
 
 **READ: THE ORIGINAL CAMPAIGNS CYCLERS USE MAP COMMANDS, NOT VOTES. DON'T ACCIDENTALLY INVALIDATE YOUR RUNS BECAUSE YOU HIT THE BIND AS IF IT WAS A VOTE AND END UP FAILING TO COMPLETE THE CAMPAIGN.**
 
@@ -147,7 +147,7 @@ These cyclers use map commands exclusively instead of votes because on version 1
 | Blood Harvest              | No Mercy               |
 | Dead Air                   | Dead Air               |
 
-## All Campaigns
+### All Campaigns
 
 These cyclers will use votes, as there is no advantage to using map command over votes on any version that has all 6 campaigns included. You can replace the votes with map commands if you want to, though.
 
