@@ -64,10 +64,6 @@ For Order 3, Swamp goes first because you would reset for a tank boost on map 1 
 
 # All Campaigns (14 - including The Last Stand)
 
-For now, I will just paste what I wrote on the Campaign Cyclers page.
-
-For this category, the order can be whatever you want it to be. Dead Air is recommended as first or second due to skipping the Crane event on map 2 being a pretty large timesave, but also being fairly difficult to do.
-
 | Order 1 (failzz 2:29:43) | Order 2 (Charlastik 2:29:xx choke) | Order 3 (Charlastik 2:38 FWR) |
 |--------------------------|------------------------------------|-------------------------------|
 | The Passing              | Dead Air                           | The Passing                   |
@@ -85,12 +81,44 @@ For this category, the order can be whatever you want it to be. Dead Air is reco
 | Blood Harvest            | Blood Harvest                      | Blood Harvest                 |
 | The Last Stand           | The Last Stand                     | Dead Air                      |
 
+For this category, the order can be whatever you want it to be. Dead Air is recommended as first or second due to skipping the Crane event on map 2 being a pretty large timesave, but also being fairly difficult to do. Passing is also highly recommended to be as early as possible as it's a very RNG heavy campaign (if you are trying to go as fast as possible - you NEED a bile and adren on map 2 - although if your hops are really good, you can get away with not having a bile).
+
 Order 1 and 2 are identical except for Dead Air and Passing switching places. I included Order 3 since it was the original former world record and different enough that it's worth mentioning, although putting Dead Air last is not optimal given that it's skippable even for people who can't bunnyhop well (this will be covered on the Dead Air page whenever I get around to making those).
 
 # L4D1 Original Campaigns
 
-To be completed later.
+| Order 1 (Charlastik 40:27) | Order 2 (failzz 40:42) |
+|----------------------------|------------------------|
+| No Mercy                   | Death Toll             |
+| Death Toll                 | Blood Harvest          |
+| Blood Harvest              | No Mercy               |
+| Dead Air                   | Dead Air               |
+
+Dead Air is suggested to be put toward the end of the run as it's very easy and near impossible to die on, unless you get bad tank spawns.
+
+With order 1, you're getting No Mercy out of the way first. The main issue with No Mercy is that bad tank spawns can pretty much guarantee a reset (or death), so it's kind of dangerous to do later in the run. However, it's very frustrating to constantly reset on (and often the issue becomes more "in your head" than with the game), so failzz put it later. 
+
+Putting Death Toll first has its own advantages, as you pretty much 100% *need* a pipe bomb for the skip on Streets (map 4), and even then, you can still screw it up if you're unlucky. 
+
+The main thing to take away from this is that you can get a good time with either order, you should decide which you want to do based on which campaign(s) you find more enjoyable to reset on.
 
 # L4D1 All Campaigns
 
-To be completed later.
+| Order 1 (Charlastik 55:30) | Order 2 (failzz 56:46) |
+|----------------------------|------------------------|
+| The Sacrifice              | The Sacrifice          |
+| No Mercy                   | Crash Course           |
+| Death Toll                 | Blood Harvest          |
+| Dead Air                   | Dead Air               |
+| Crash Course               | Death Toll             |
+| Blood Harvest              | No Mercy               |
+
+No matter what, Sacrifice is a must for first campaign for two reasons: the map 1 tank fight, and the finale skip. 
+
+For map 1, in order to go as fast as possible, you want to down the bots immediately and hope for a good autoshotgun spawn to kill the tank with. If you don't get this, or if you just get unlucky with common spawns during the tank fight, it's a guaranteed reset.
+
+Even when you get out of map 1 with good pace, the finale is still a joke. The strat/skip is exact same as you would do on old versions of L4D2, except common jumps are a total joke on L4D1 and are nie-impossible to get a boost high enough to do the skip, especially without a pipe bomb. For these reasons, if your intention is to go as fast as possible, you should put Sacrifice first.
+
+After that, it's mostly a matter of preference and what you find to be more difficult for yourself. It's worth noting that Dead Air is nowhere near as "free" as it is on 1.0.0.5, because you cannot skip the Crane event unless you hit the hop line, and you also need to play out the entirety of the map 3 event.
+
+Personally, I believe failzz was a psychopath for putting Death Toll AND No Mercy at the end, as that's simply just a lot to gamble on.

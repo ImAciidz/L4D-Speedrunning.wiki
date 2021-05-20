@@ -4,7 +4,9 @@
 
 This page should cover everything in the video, plus more. If you're confused about something, ask in [the speedrunning Discord](https://discord.com/invite/JAUCEJmm2H).
 
-Downloads are at the bottom of the page.
+Please see the [routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) page for explanations on the campaign orders; if I put them on this page it would be too cluttered.
+
+**Downloads are in the "releases" section on the GitHub repo itself.**
 
 # What is a campaign cycler?
 A campaign cycler is used to vote to the next campaign in a multi-campaign run. 
@@ -19,7 +21,7 @@ Depending on the category, you might use the ``map`` command in place of ``callv
 **When using a map command to change campaigns, make sure it happens after the finale cutscene is triggered (all HUD elements disappear), or you will invalidate the run as the campaign won't count as completed if you do it before.**
 
 # How to install/use
-Once you've downloaded a cycler from below, navigate to your game installation folder and place it in the ``cfg`` folder: for L4D2 - ``Left 4 Dead 2\left4dead2\cfg`` - or for L4D1 - ``Left 4 Dead\left4dead\cfg``. If your version's base folder is named differently or capitalized differently, that is fine. Please don't ask in discord if that's okay, because it is. You will not have to create any folders for this, they will already exist. If they're not there, you're clearly not looking in the right place.
+Once you've downloaded a cycler from releases, navigate to your game installation folder and place it in the ``cfg`` folder: for L4D2 - ``Left 4 Dead 2\left4dead2\cfg`` - or for L4D1 - ``Left 4 Dead\left4dead\cfg``. If your version's base folder is named differently or capitalized differently, that is fine. Please don't ask in discord if that's okay, because it is. You will not have to create any folders for this, they will already exist. If they're not there, you're clearly not looking in the right place.
 
 Once you've put it in there, at the top of the explorer window, click "View" and check "Enable File Extensions". Once you do that, you should be able to see that basically everything in the cfg folder has ``.cfg`` appended to it. 
 
@@ -130,4 +132,32 @@ Check releases for downloads.
 
 # Cycler Links - L4D1
 
-WIP
+## Original Campaigns
+
+**READ: THE ORIGINAL CAMPAIGNS CYCLERS USE MAP COMMANDS, NOT VOTES. DON'T ACCIDENTALLY INVALIDATE YOUR RUNS BECAUSE YOU HIT THE BIND AS IF IT WAS A VOTE AND END UP FAILING TO COMPLETE THE CAMPAIGN.**
+
+**ADDITIONALLY, THERE IS AN EXTRA ALIAS INCLUDED, CALLED ``CampaignCurrent``. THIS WILL RESTART THE CAMPAIGN IF THE CUTSCENE SKIP FAILS. HIGHLY RECOMMENDED TO HAVE THIS BOUND!**
+
+These cyclers use map commands exclusively instead of votes because on version 1.0.0.5 of L4D1, cutscenes can be skipped by using the map command to start a campaign and you save a considerable amount of time by doing so. Read the [routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) page to understand the differences between these orders.
+
+| Order 1 (Charlastik 40:27) | Order 2 (failzz 40:42) |
+|----------------------------|------------------------|
+| No Mercy                   | Death Toll             |
+| Death Toll                 | Blood Harvest          |
+| Blood Harvest              | No Mercy               |
+| Dead Air                   | Dead Air               |
+
+## All Campaigns
+
+These cyclers will use votes, as there is no advantage to using map command over votes on any version that has all 6 campaigns included. You can replace the votes with map commands if you want to, though.
+
+Read the [routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) page to understand the differences between these orders.
+
+| Order 1 (Charlastik 55:30) | Order 2 (failzz 56:46) |
+|----------------------------|------------------------|
+| The Sacrifice              | The Sacrifice          |
+| No Mercy                   | Crash Course           |
+| Death Toll                 | Blood Harvest          |
+| Dead Air                   | Dead Air               |
+| Crash Course               | Death Toll             |
+| Blood Harvest              | No Mercy               |
