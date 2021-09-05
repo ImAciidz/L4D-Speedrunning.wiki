@@ -44,9 +44,9 @@ In this case, I'll pretend the cycler you want to edit the order of is for main 
 
 ```
 alias Campaign01 DarkCarnival;	alias Campaign01Say "say Dark Carnival selected"
-alias Campaign02 TheParish;		alias Campaign02Say "say The Parish selected"
+alias Campaign02 TheParish;	alias Campaign02Say "say The Parish selected"
 alias Campaign03 DeadCenter;	alias Campaign03Say "say Dead Center selected"
-alias Campaign04 HardRain;		alias Campaign04Say "say Hard Rain selected"
+alias Campaign04 HardRain;	alias Campaign04Say "say Hard Rain selected"
 alias Campaign05 SwampFever;	alias Campaign05Say "say Swamp Fever selected"
 ```
 
@@ -55,9 +55,9 @@ Let's then say you want to make it so that Hard Rain is 5th, and Swamp Fever is 
 To make Hard Rain 5th and Swamp Fever 4th, simply change the number attached to ``Campaign04`` and ``Campaign04Say`` to ``05``, and vice versa for the one that was originally 05 to 04. It would look like this afterward: 
 ```
 alias Campaign01 DarkCarnival;	alias Campaign01Say "say Dark Carnival selected"
-alias Campaign02 TheParish;		alias Campaign02Say "say The Parish selected"
+alias Campaign02 TheParish;	alias Campaign02Say "say The Parish selected"
 alias Campaign03 DeadCenter;	alias Campaign03Say "say Dead Center selected"
-alias Campaign05 HardRain;		alias Campaign05Say "say Hard Rain selected"
+alias Campaign05 HardRain;	alias Campaign05Say "say Hard Rain selected"
 alias Campaign04 SwampFever;	alias Campaign04Say "say Swamp Fever selected"
 ```
 
