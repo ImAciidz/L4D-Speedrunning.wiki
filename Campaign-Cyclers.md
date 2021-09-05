@@ -21,7 +21,7 @@ Depending on the category, you might use the ``map`` command in place of ``callv
 **When using a map command to change campaigns, make sure it happens after the finale cutscene is triggered (all HUD elements disappear), or you will invalidate the run as the campaign won't count as completed if you do it before.**
 
 # How to install/use
-Once you've downloaded a cycler from releases, navigate to your game installation folder and place it in the ``cfg`` folder: for L4D2 - ``Left 4 Dead 2\left4dead2\cfg`` - or for L4D1 - ``Left 4 Dead\left4dead\cfg``. If your version's base folder is named differently or capitalized differently, that is fine. Please don't ask in discord if that's okay, because it is. You will not have to create any folders for this, they will already exist. If they're not there, you're clearly not looking in the right place.
+Once you've downloaded a cycler from releases, navigate to your game installation folder and place it in the ``cfg`` folder: for L4D2 - ``Left 4 Dead 2\left4dead2\cfg`` - or for L4D1 - ``Left 4 Dead\left4dead\cfg``. If your version's base folder is named differently or capitalized differently, that is fine. You will not have to create any folders for this, they will already exist. If they're not there, you're clearly not looking in the right place.
 
 Once you've put it in there, at the top of the explorer window, click "View" and check "Enable File Extensions". Once you do that, you should be able to see that basically everything in the cfg folder has ``.cfg`` appended to it. 
 
