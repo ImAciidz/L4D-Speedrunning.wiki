@@ -29,11 +29,16 @@
         * ``-lv`` also allows you to literally delete a witch by blowing it up with any explosive. Very useful for Expert Realism, works on any version of the game.
     * ``-high`` forces the game into high priority mode which should help performance as well. For me, L4D1 v1.0 was unplayable without it.
 
-## Autoexec/Config/Campaign Cyclers
-* See wiki page on [[Autoexecs|Autoexecs]] (TODO: Create this page and link here - also add link to cycler page)
-
 ## Video Settings
-* TODO
+* Be aware that on versions we host that are older than 2.1.4.7, many people face a bug where multicore rendering gets turned off on startup. There is presently no workaround.
+* Additionally, any time you change video settings on these versions, chances are after you confirm the changes you'll have to go back into the options menu and re-enable multicore rendering.
+    * Performance will suffer drastically if you don't have it enabled.
+
+## Autoexec/Config/Campaign Cyclers
+* See wiki page on [[Autoexecs|Autoexecs]] and [[Campaign Cyclers|Campaign-Cyclers]].
+* You will definitely want to set up an autoexec.
+
+
 
 ## Troubleshooting
 * TODO (Steam is not running, game exe deleting inexplicably, etc)
