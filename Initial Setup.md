@@ -17,7 +17,7 @@
 4. Once extraction is complete, use ``run.bat`` to launch the game. **THIS IS REQUIRED FOR 2.0.2.7-2.0.9.1** (and the versions in between those). If you don't use the ``run.bat`` file for these versions, **Steam will break.** In the event you accidentally do this, just restart Steam and other games should work again (you will likely get a "Steam is not running" error otherwise).
 
 ## Raw Input
-* Any version below 2.0.5.6 does not have the ``m_rawinput`` cvar, so all old versions (even those with the cvar) are bundled with [RInput 1.44](https://github.com/VolsandJezuz/Rinput-Library/releases/tag/v1.44). This can be enabled/disabled by opening run.bat with a text editor - go to where it says ``set raw_mouse=yes``, replace ``yes`` with ``no`` (or opposite), then save the file.
+* Any version below 2.0.5.6 does not have the ``m_rawinput`` cvar, so all old versions (even those with the cvar) are bundled with [RInput 1.44](https://github.com/VolsandJezuz/Rinput-Library/releases/tag/v1.44). This can be enabled/disabled by opening run.bat with a text editor - go to where it says ``set raw_mouse=yes`` (or ``no``), replace ``yes`` with ``no`` (or opposite), then save the file.
 * RInput can be flagged by your AV as unsafe, so you may have to make an exception for it to prevent it from being deleted.
 
 ## Launch Options
@@ -29,8 +29,8 @@
         * ``-lv`` also allows you to literally delete a witch by blowing it up with any explosive. Very useful for Expert Realism, works on any version of the game.
     * ``-high`` forces the game into high priority mode which should help performance as well. For me, L4D1 v1.0 was unplayable without it.
 
-## Autoexec
-* See wiki page on Autoexec (TODO: Create this page and link here)
+## Autoexec/Config/Campaign Cyclers
+* See wiki page on Autoexec (TODO: Create this page and link here - also add link to cycler page)
 
 ## Video Settings
 * TODO
