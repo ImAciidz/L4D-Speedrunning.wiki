@@ -30,7 +30,10 @@
     * ``-high`` forces the game into high priority mode which should help performance as well. For me, L4D1 v1.0 was unplayable without it.
 
 ## Autoexec/Config/Campaign Cyclers
-* See wiki page on Autoexec (TODO: Create this page and link here - also add link to cycler page)
+* See wiki page on [[Autoexecs|Autoexecs]] (TODO: Create this page and link here - also add link to cycler page)
 
 ## Video Settings
 * TODO
+
+## Troubleshooting
+* TODO (Steam is not running, game exe deleting inexplicably, etc)
