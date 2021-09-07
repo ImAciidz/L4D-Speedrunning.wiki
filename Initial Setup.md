@@ -45,7 +45,7 @@
     * Performance will suffer drastically if you don't have it enabled.
 * TODO: Add image of ideal graphics settings, NO HIGH SHADERS
 
-## Autoexec/Config/Campaign Cyclers
+## Autoexec/Binds/Config/Campaign Cyclers
 * See wiki pages on [[Autoexecs|Autoexecs]] and [[Campaign Cyclers|Campaign-Cyclers]].
 * You will definitely want to set up a basic autoexec at minimum.
 
