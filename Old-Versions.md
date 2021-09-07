@@ -16,6 +16,6 @@
 | 2.0.6.3 |   March 23 2011  |    Cold Stream Beta (illegal in runs)    |     123    |
 | 2.0.7.5 |   July 22 2011   |           Cold Stream, Dead Air          |     33     |
 | 2.0.9.1 |  November 4 2011 |      All Campaigns Legacy, L4D1 ILs      |      4     |
-| 2.1.4.7 |  February 2 2016 |     Category Extensions, Sacrifice IL    |      5     |
+| 2.1.4.7 |  February 2 2016 |     Category Extensions, Sacrifice & Crash Course IL    |      5     |
 | 2.2.0.3 |  October 2 2020  | All Campaigns Solo/Co-op, The Last Stand |      6     |
 |  Newest | Whenever that is |         Newer Category Extensions        |  A million |
