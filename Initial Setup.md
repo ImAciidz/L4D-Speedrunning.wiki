@@ -17,25 +17,6 @@
 3. Once downloaded, right click on the archive and hover over 7-zip in the context menu. From here, click on ``Extract to...`` or ``Extract here``, depending on where you want the game to be located. Avoid putting the game in a location such as the root of your OS drive. 
 4. Once extraction is complete, use ``run.bat`` to launch the game. **THIS IS REQUIRED FOR 2.0.2.7-2.0.9.1** (and the versions in between those). If you don't use the ``run.bat`` file for these versions, **Steam will break.** In the event you accidentally do this, just restart Steam and other games should work again (you will likely get a "Steam is not running" error otherwise).
 
-## Steam Cloud
-* Like every source game, your controls/binds are synced between computers automatically through Steam cloud.
-* However, this comes with the consequence that your controls and binds are synced between old versions and the newest Steam version as well.
-* This is annoying because you don't really want to accidentally hit dumb speedrun binds when playing casual/versus on the newest Steam version.
-    * You can fix this by either setting up specific binds/unbinds per version in your autoexecs, or just simply turn off the "sync through Steam cloud" in the options menu of the old version. 
-
-## Raw Input
-* Any version below 2.0.5.6 does not have the ``m_rawinput`` cvar, so all old versions (even those with the cvar) are bundled with [RInput 1.44](https://github.com/VolsandJezuz/Rinput-Library/releases/tag/v1.44). This can be enabled/disabled by opening run.bat with a text editor - go to where it says ``set raw_mouse=yes`` (or ``no``), replace ``yes`` with ``no`` (or opposite), then save the file.
-* RInput can be flagged by your AV as unsafe, so you may have to make an exception for it to prevent it from being deleted.
-
-## Launch Options
-* The simplest way to edit/add launch options for the old versions is to use the included ``game-params.txt`` file, located in the base folder of the game install. 
-* You can either put everything on the same line, or put each launch option on separate lines. 
-* I would at minimum suggest you use ``-novid``, which automatically skips the Valve intro videos at the start.
-* Additionally, I'd also suggest ``-lv`` and ``-high``. 
-    * ``-lv`` puts the game into low violence mode, which makes infected bodies disappear shortly after dying, and disables gore. People on weaker systems should get higher performance with this enabled. Also just generally improves visibility during horde situations.
-        * ``-lv`` also allows you to literally delete a witch by blowing it up with any explosive. Very useful for Expert Realism, works on any version of the game.
-    * ``-high`` forces the game into high priority mode which should help performance as well. For me, L4D1 v1.0 was unplayable without it.
-
 ## Video Settings
 * DO NOT USE HIGH OR VERY HIGH SHADERS.
     * High/very high shaders adds extra foliage to Swamp Fever which is just really stupid and arguably
@@ -49,6 +30,25 @@
 * See wiki pages on [[Autoexecs|Autoexecs]] and [[Campaign Cyclers|Campaign-Cyclers]].
 * You will definitely want to set up a basic autoexec at minimum.
 
+## Launch Options
+* The simplest way to edit/add launch options for the old versions is to use the included ``game-params.txt`` file, located in the base folder of the game install. 
+* You can either put everything on the same line, or put each launch option on separate lines. 
+* I would at minimum suggest you use ``-novid``, which automatically skips the Valve intro videos at the start.
+* Additionally, I'd also suggest ``-lv`` and ``-high``. 
+    * ``-lv`` puts the game into low violence mode, which makes infected bodies disappear shortly after dying, and disables gore. People on weaker systems should get higher performance with this enabled. Also just generally improves visibility during horde situations.
+        * ``-lv`` also allows you to literally delete a witch by blowing it up with any explosive. Very useful for Expert Realism, works on any version of the game.
+    * ``-high`` forces the game into high priority mode which should help performance as well. For me, L4D1 v1.0 was unplayable without it.
+
+## Steam Cloud
+* Like every source game, your controls/binds are synced between computers automatically through Steam cloud.
+* However, this comes with the consequence that your controls and binds are synced between old versions and the newest Steam version as well.
+* This is annoying because you don't really want to accidentally hit dumb speedrun binds when playing casual/versus on the newest Steam version.
+    * You can fix this by either setting up specific binds/unbinds per version in your autoexecs, or just simply turn off the "sync through Steam cloud" in the options menu of the old version. 
+
+## Raw Input
+* Any version below 2.0.5.6 does not have the ``m_rawinput`` cvar, so all old versions (even those with the cvar) are bundled with [RInput 1.44](https://github.com/VolsandJezuz/Rinput-Library/releases/tag/v1.44). This can be enabled/disabled by opening run.bat with a text editor - go to where it says ``set raw_mouse=yes`` (or ``no``), replace ``yes`` with ``no`` (or opposite), then save the file.
+* RInput can be flagged by your AV as unsafe, so you may have to make an exception for it to prevent it from being deleted.
+
 ## Adding old verions to your Steam library for ease of launching
 1. In the bottom left of the library in Steam, click ``Add a game``
 2. From here, click ``Add a Non-Steam Game...``
@@ -60,6 +60,7 @@
 * Unfortunately because this game is dumb, there is no way to forcefully disable  the Steam workshop.
 * As a result, any of the old versions with workshop support will automatically redownload all of your workshop addons, which can end up using a lot of space.
 * So, here's how to sync/mirror the addons folder between each of these versions:
+    * Video tutorial for the confused (TODO)
     * First, head to [this page](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html#download)
     * Download the link shell extension for "All Windows 64", and run the installer
     * You may need to reboot your computer for it to begin working
@@ -73,6 +74,12 @@
 
 ## Troubleshooting
 Not a comprehensive list of issues, but here they are:
+* Game is running in insecure mode - prevents you from joining any matches
+    * Close game, remove launch option ``-insecure`` if you have it and add ``-Steam``, then restart game.
+* Game is extremely dark
+    * This is a bug that is commonly experienced on integrated Intel graphics
+    * The fix is to add ``"setting.mat_tonemapping_occlusion_use_stencil" "1"`` to ``video.txt``, located in ``Left 4 Dead 2\left4dead2\cfg``
+    * You may need to set the file to read-only in properties, and this may not work on old versions such as 2.0.0.0
 * Steam is not running
     * Restart Steam.
         * May need to restart a few times for good measure
