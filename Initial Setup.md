@@ -19,7 +19,8 @@
 
 ## Video Settings
 * DO NOT USE HIGH OR VERY HIGH SHADERS.
-    * High/very high shaders adds extra foliage to Swamp Fever which is just really stupid and arguably
+    * High/very high shaders adds extra foliage to Swamp Fever which is just really stupid and makes it harder to see
+    * High/very high also just generally makes it harder to see finer details in the distance, especially when you take adrenaline
 * Be aware that on all versions we host that are older than 2.1.4.7, many people face a bug where multicore rendering gets turned off on startup. There is presently no workaround.
     * It is suspected that playing on all lowest settings causes this, so try using all medium settings at minimum to see if the bug goes away for you.
 * Additionally, any time you change video settings on these versions, chances are after you confirm the changes you'll have to go back into the options menu and re-enable multicore rendering.
@@ -60,7 +61,7 @@
 * Unfortunately because this game is dumb, there is no way to forcefully disable  the Steam workshop.
 * As a result, any of the old versions with workshop support will automatically redownload all of your workshop addons, which can end up using a lot of space.
 * So, here's how to sync/mirror the addons folder between each of these versions:
-    * Video tutorial for the confused (TODO)
+    * [Video tutorial for the confused](https://www.youtube.com/watch?v=b68G90zfuQA)
     * First, head to [this page](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html#download)
     * Download the link shell extension for "All Windows 64", and run the installer
     * You may need to reboot your computer for it to begin working
