@@ -1,39 +1,41 @@
 ## Submission/Proof Requirements
-All runs require proof in the form of suitable video (with audio). Video must be recorded as you play (not demo playback) and be uncut for the duration of run time. The submission video must contain mostly the speedrun itself (some extra footage is fine, but a whole livestream is not).
+* All runs require proof in the form of suitable video (with audio). Video must be recorded as you play (not demo playback) and be uncut for the duration of run time. The submission video must contain mostly the speedrun itself (some extra footage is fine, but a whole livestream is not).
 
-Game audio must be clear enough to confirm that no addons or modifications were used. **Video must be hosted on a permanent platform, such as YouTube or as a Twitch highlight**. A Twitch VOD is not acceptable as it will expire.
+* **Runs which meet a top X standard are required to have demo proof in addition to video.** For co-op, if the run meets the top X requirement, all players in the run must record and link their zipped demos in the submission. An explanation of the top X standard can be found here: [link](https://www.speedrun.com/l4d2/thread/4m5g0), and a demo recording tutorial for this game can be found [here](https://www.youtube.com/watch?v=xC7AEO644yM)
 
-**All co-op runs must be played on a local server** (via lobby or map command), and the submitted perspective must be of the host, or whoever loads first. Co-op runs can be completed with any number of 2, 3 or 4 players. Only players who were present at the start of the run and completed at least one whole campaign can be credited in the record.
+* Game audio must be clear enough to confirm that no addons or modifications were used. **Video must be hosted on a permanent platform, such as YouTube or as a Twitch highlight**. A Twitch VOD is not acceptable as it will expire.
 
-It is highly recommended to capture your mouse cursor for accurate load removal. Alternatively, you can accept a slight time loss by leaving the red "4" loading icon in the upper-right unobstructed instead.
+* **All co-op runs must be played on a local server** (via lobby or map command), and the submitted perspective must be of the host, or whoever loads first. Co-op runs can be completed with any number of 2, 3 or 4 players. Only players who were present at the start of the run and completed at least one whole campaign can be credited in the record.
 
-It is highly recommended for any runners on PC to use LiveSplit and the included autosplitter. It can be enabled by right-clicking in Livesplit, clicking “Edit Splits”, and clicking “Activate”, however it is not required for your run to be verified.
+* You must keep the red "4" loading icon in the top right unobstructed during loading screens, and should capture the mouse cursor for accurate load removal.
 
-Milliseconds (ms) are used only as a tiebreaker by verifiers, please leave it blank when submitting.
+* It is highly recommended for any runners on PC to use LiveSplit and the included autosplitter. It can be enabled by right-clicking in Livesplit, clicking “Edit Splits”, and clicking “Activate”, however it is not required for your run to be verified.
+
+* Milliseconds (ms) are used only as a tiebreaker by verifiers, please leave it blank when submitting.
 
 ## Gameplay Requirements
 
-**All addons and modifications to the game files are banned from use.** This includes any kind of textures, reskins, changes to audio, autojump scripts, etc.
+* **All addons and modifications to the game files of any kind (outside of config/autoexec) are banned from use.** This includes any kind of textures, reskins, changes to audio, autojump scripts, etc. Null movement/null cancelling is banned.
 
-For runs that have multiple campaigns, they can be played in any order you'd like, but each campaign must be played in a single, unbroken instance, from its first map to its last. 
+* For runs that have multiple campaigns, they can be played in any order you'd like, but each campaign must be played in a single, unbroken instance, from its first map to its last. 
 
-A campaign's finale must fade to black (when the cutscene begins) to count as completed. An incomplete campaign will invalidate a run.
+* A campaign's finale must fade to black (when the cutscene begins) to count as completed. An incomplete campaign will invalidate a run.
 
-You cannot change game versions mid-run, you must commit to what you started with.
+* You cannot change game versions mid-run, you must commit to what you started with.
 
 ## Timing
 
-Run time starts when any element of your HUD appears in the first map.
+* Run time starts when any element of your HUD appears in the first map.
 
-Ends on the last frame any element of your HUD can be seen during the escape in the final map.
+* Ends on the last frame any element of your HUD can be seen during the escape in the final map.
 
-Entering the rescue during the finale of each campaign must fade to a completely black screen (no HUD elements) to count as completed, when the finale cutscene begins.
+* Entering the rescue during the finale of each campaign must fade to a completely black screen (no HUD elements) to count as completed, when the finale cutscene begins.
 
-For runs starting on No Mercy, time starts when you enter first-person view.
+* For runs starting on No Mercy, time starts when you enter first-person view.
 
-It is not required to show a timer for a valid submission, unobstructed gameplay is all you need.
+* It is not required to show a timer for a valid submission, unobstructed gameplay is all you need.
 
-A tutorial on how to calculate a without loads time manually is available in the "Guides" section.
+* A tutorial on how to calculate a without loads time manually is available in the "Guides" section.
 
 ## Banned Commands
 Console commands protected under "sv_cheats" are banned during the run as well as the following:
@@ -54,9 +56,12 @@ The following console commands are allowed:
 - `cl_viewmodelfovsurvivor` 
 - `cl_glow` commands (for highlights) 
 - `cl_crosshair` commands 
-- cl_interp/ratio, cl_update/cmdrate 
+- `cl_interp` & `cl_interp_ratio`, `cl_updaterate` & `cl_cmdrate` 
 - `cl_showpos` 
 - `r_cleardecals` 
 - `callvote` (to change difficulty, and change campaigns. Cannot use the exploit to kick bots with this command)
+- `snd_mixahead`
+- `volume` and `snd_musicvolume`
+- `cc_predisplay_time` & `cc_linger_time`
 
 For any other commands, ask a verifier or moderator, preferably through the Discord linked on the sidebar.

@@ -47,7 +47,7 @@
     * You can fix this by either setting up specific binds/unbinds per version in your autoexecs, or just simply turn off the "sync through Steam cloud" in the options menu of the old version. 
 
 ## Raw Input
-* Any version below 2.0.5.6 does not have the ``m_rawinput`` cvar, so all old versions (even those with the cvar) are bundled with [RInput 1.44](https://github.com/VolsandJezuz/Rinput-Library/releases/tag/v1.44). This can be enabled/disabled by opening run.bat with a text editor - go to where it says ``set raw_mouse=yes`` (or ``no``), replace ``yes`` with ``no`` (or opposite), then save the file.
+* Any version below 2.0.5.6 does not have the ``m_rawinput`` cvar, so for versions older than that, it is suggested to add [RInput 1.44](https://github.com/VolsandJezuz/Rinput-Library/releases/tag/v1.44). TODO: fix explanation This can be enabled/disabled by opening run.bat with a text editor - go to where it says ``set raw_mouse=yes`` (or ``no``), replace ``yes`` with ``no`` (or opposite), then save the file.
 * RInput can be flagged by your AV as unsafe, so you may have to make an exception for it to prevent it from being deleted.
 
 ## Adding old verions to your Steam library for ease of launching
