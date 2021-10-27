@@ -1,11 +1,19 @@
 ## [Home](home)
 
-### [Initial Setup](initial-setup)
+## Existing pages:
+### For new players:
+* [Initial Setup](initial-setup)
+* [Autoexecs](autoexecs)
+* [Old Version Information](old-versions)
+* [Full-game Routing](fullgame-routing)
+* [Campaign Cyclers](campaign-cyclers)
+### Other stuff/uncategorized:
+* [Useful Console Commands](console-commands)
+* [Speedrun.com rules](rules) 
+* [Speedtech](speedtech)
 
-### [Testicles](Cock?)
 
-# These links are nonsense, I stole this from Derpduck
-## Official Campaigns
+## Official Campaigns (THESE LINKS ARE NONSENSE, I STOLE THIS FROM DERPDUCK)
 ### Dead Center
 1. [Hotel](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-1-Hotel)
 2. [Streets](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-2-Streets)
