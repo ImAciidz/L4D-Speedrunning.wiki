@@ -7,7 +7,7 @@
 
 # L4D2 Versions Relevant for Speedrunning
 
-| Version |   Release Date   |                   Primary Usage                  |
+| Version |   Release Date   |             Simplified Primary Usage             |
 |:-------:|:----------------:|:------------------------------------------------:|
 | 2.0.0.0 | November 17 2009 |                Main Campaigns Solo               |
 | 2.0.1.2 |   April 22 2010  |                 The Passing Solo                 |
@@ -20,7 +20,7 @@
 | 2.2.0.3 |  October 2 2020  |     All Campaigns Solo/Co-op, The Last Stand     |
 |  Newest | Whenever that is |             Newer Category Extensions            |
 
-## Which version should you use for a given campaign?
+## Which version should you use for a given/categorycampaign?
 
 |   Campaign/Category  |       Solo      |      Co-Op      |                                                                                                                                   Notes                                                                                                                                  |
 |:--------------------:|:---------------:|:---------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
