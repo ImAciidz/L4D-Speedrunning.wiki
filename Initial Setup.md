@@ -61,6 +61,7 @@
 * Unfortunately because this game is dumb, there is no way to forcefully disable  the Steam workshop.
 * As a result, any of the old versions with workshop support will automatically redownload all of your workshop addons, which can end up using a lot of space.
 * So, here's how to sync/mirror the addons folder between each of these versions:
+    * If you are familiar with the mklink command, you can do this yourself (just create junctions from the original addons folder in your Steam Newest installation of the game)
     * [Video tutorial for the confused](https://www.youtube.com/watch?v=b68G90zfuQA)
     * First, head to [this page](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html#download)
     * Download the link shell extension for "All Windows 64", and run the installer
