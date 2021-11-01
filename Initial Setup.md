@@ -21,10 +21,10 @@
 * DO NOT USE HIGH OR VERY HIGH SHADERS.
     * High/very high shaders adds extra foliage to Swamp Fever which is just really stupid and makes it harder to see
     * High/very high also just generally makes it harder to see finer details in the distance, especially when you take adrenaline
-* Be aware that on all versions we host that are older than 2.1.4.7, many people face a bug where multicore rendering gets turned off on startup. There is presently no workaround.
+* **IMPORTANT**: ENSURE MULTICORE RENDERING IS ENABLED ON EVERY STARTUP: Be aware that on all versions we host that are older than 2.1.4.7, many people face a bug where multicore rendering gets turned off on startup, or when you change video settings.
     * It is suspected that playing on all lowest settings causes this, so try using all medium settings at minimum to see if the bug goes away for you.
-* Additionally, any time you change video settings on these versions, chances are after you confirm the changes you'll have to go back into the options menu and re-enable multicore rendering.
-    * Performance will suffer drastically if you don't have it enabled.
+    * Additionally, any time you change video settings on these versions, chances are after you confirm the changes you'll have to go back into the options menu and re-enable multicore rendering.
+        * Performance will suffer drastically if you don't have it enabled.
 * TODO: Add image of ideal graphics settings, NO HIGH SHADERS
 
 ## Autoexec/Binds/Config/Campaign Cyclers
@@ -47,7 +47,15 @@
     * You can fix this by either setting up specific binds/unbinds per version in your autoexecs, or just simply turn off the "sync through Steam cloud" in the options menu of the old version. 
 
 ## Raw Input
-* Any version below 2.0.5.6 does not have the ``m_rawinput`` cvar, so for versions older than that, it is suggested to add [RInput 1.44](https://github.com/VolsandJezuz/Rinput-Library/releases/tag/v1.44). TODO: fix explanation This can be enabled/disabled by opening run.bat with a text editor - go to where it says ``set raw_mouse=yes`` (or ``no``), replace ``yes`` with ``no`` (or opposite), then save the file.
+* Any version below 2.0.5.6 does not have the ``m_rawinput`` cvar, so for versions older than that, it is suggested to add RInput (injectable raw input).
+* Downloads (IT IS VITAL THAT YOU SELECT THE CORRECT ONE FOR THE VERSION YOU ARE USING) 
+    * [For 2.0.0.0 and 2.0.1.2](https://cdn.discordapp.com/attachments/730129286047989760/877842146126872646/rinput-2000-2012-2147-2203-newest.zip)
+    * [For 2.0.2.7 and 2.0.4.5](https://cdn.discordapp.com/attachments/730129286047989760/877840755429871647/rinput-2027-2045-2063-2075-2091.zip)
+    * [For any L4D1 version](https://cdn.discordapp.com/attachments/730129286047989760/892608491091546122/rinput-l4d1-any-version.zip)
+* Simply extract files to the base folder of the desired L4D version (you will overwrite the original run.bat).
+* NOTE: The first one can be used on 2.1.4.7/2.2.0.3/Newest as well if you wanted to for some reason. Same goes for the second - it will work on 2.0.6.3/2.0.7.5/2.0.9.1.
+* IF YOU USE THE WRONG ONE, you risk temporarily breaking your Steam until you restart Steam/your computer.
+* If for some reason you want to turn off RInput, open run.bat with a text editor - go to where it says ``set raw_mouse=yes``, replace ``yes`` with ``no``, then save the file.
 * RInput can be flagged by your AV as unsafe, so you may have to make an exception for it to prevent it from being deleted.
 
 ## Adding old verions to your Steam library for ease of launching
