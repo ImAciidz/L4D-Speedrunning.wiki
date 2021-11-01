@@ -22,7 +22,7 @@
 
 ## Which version should you use for a given L4D2 category/campaign?
 
-|   Campaign/Category  |       Solo      |      Co-Op      |                                                                                                                                   Notes                                                                                                                                  |
+|   Campaign/Category  |       Solo      |      Co-op      |                                                                                                                                   Notes                                                                                                                                  |
 |:--------------------:|:---------------:|:---------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 |    Main Campaigns    |     2.0.0.0     | 2.0.2.7-2.0.4.5 |                                                                                       Solo relies on infinite stumble for Swamp, co-op needs later versions for modern bot pathing                                                                                       |
 | All Campaigns Legacy |     2.0.9.1     |     2.0.9.1     |                                                                                                           Not much to say, first release with all 13 campaigns                                                                                                           |
