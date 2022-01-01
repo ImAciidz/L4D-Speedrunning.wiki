@@ -39,15 +39,13 @@
 Console commands protected under "sv_cheats" are banned during the run as well as the following:
 
 - `z_difficulty`
-- `changelevel`*** -------------- December 27th 2016
+- `changelevel` -------------- December 27th 2016
 - `kick` ----------------------- April 19th 2015
 - `thirdpersonshoulder` ----- June 2017
 - `jointeam` ----------------- August 2017
 - `report_entities` ----------- February 2018
 - `wait` ----------------------- March 2021
 - `-dev` launch option ------- March 2021
-
-**Changelevel is unbanned for L4D1 v1.0.0.5 ONLY** if recording demos for a top level run.
 
 ## Command Whitelist
 The following console commands are allowed:
