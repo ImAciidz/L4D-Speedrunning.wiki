@@ -1,7 +1,7 @@
 ## Submission/Proof Requirements
-* All runs require proof in the form of suitable video (with audio). Video must be recorded as you play (not demo playback) and be uncut for the duration of run time. The submission video must contain mostly the speedrun itself (some extra footage is fine, but a whole livestream is not).
+* **ALL RUNS** require proof in the form of suitable video (with audio). Video must be recorded as you play (not demo playback) and be uncut for the duration of run time. The submission video must contain mostly the speedrun itself (some extra footage is fine, but a whole livestream is not).
 
-* **PC runs which meet a top X standard are required to have demo proof in addition to video.** For co-op, if the run meets the top X requirement, all players in the run must record and link their zipped demos in the submission. An explanation of the top X standard can be found here: [link](https://www.speedrun.com/l4d2/thread/4m5g0), and a demo recording tutorial for this game can be found [here](https://www.youtube.com/watch?v=xC7AEO644yM)
+* **As of January 1 2022, ALL PC RUNS must have demo proof in addition to video.** For co-op, all players in the run must record and link their zipped demos in the submission. It is highly advised that you install [SST](https://mikes.software/sst/) which overrides the ingame demo recording function to continuously record demos even when switching servers or using the main menu (provided you started recording in the first place). A demo recording tutorial for this game can be found [here](https://www.youtube.com/watch?v=xC7AEO644yM)
 
 * Game audio must be clear enough to confirm that no addons or modifications were used. **Video must be hosted on a permanent platform, such as YouTube or as a Twitch highlight**. A Twitch VOD is not acceptable as it will expire.
 
