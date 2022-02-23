@@ -11,7 +11,7 @@
 
 ## Basic Install
 
-1. Download/install 7-Zip: [Ninite (one click installer)](ninite.com/7zip) | [7-Zip.org](7-zip.org)
+1. Download/install 7-Zip: [Ninite (one click installer)](https://ninite.com/7zip) | [7-Zip.org](https://7-zip.org)
 2. Download your desired old version from #old-version-downloads in the Discord (refer to the [Old Version Table](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Old-Versions) for info on what each version is useful for).
     * Most people will be interested in 2.0.0.0 or 2.0.4.5.
 3. Once downloaded, right click on the archive and hover over 7-zip in the context menu. From here, click on ``Extract to...`` or ``Extract here``, depending on where you want the game to be located. Avoid putting the game in a location such as the root of your OS drive. 
