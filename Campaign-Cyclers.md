@@ -1,12 +1,14 @@
 # Campaign Cycler Usage Tutorial (and links!)
 
-[VIDEO TUTORIAL IF YOU'RE CONFUSED](https://youtu.be/B_vcKiqrufQ)
+[VIDEO TUTORIAL IF YOU'RE CONFUSED](https://youtu.be/B_vcKiqrufQ) (AS OF 3/2022 - THIS IS OUTDATED, READ [BELOW](#2022-mikes-cycler-generator))
 
 This page should cover everything in the video, plus more. If you're confused about something, ask in [the speedrunning Discord](https://discord.com/invite/JAUCEJmm2H).
 
 Please see the [routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) page for explanations on the campaign orders; if I put them on this page it would be too cluttered.
 
-**Downloads are in the "releases" section on the GitHub repo itself.**
+**Downloads for the premade cyclers are in the "releases" section on the GitHub repo itself.**
+
+**2022 note: I will likely do a complete refactor of this page in the future if campaign cyclers get built into SST or mike's cycler generator gets support for specifying map command/disconnect, and/or L4D1.**
 
 # What is a campaign cycler?
 A campaign cycler is used to vote to the next campaign in a multi-campaign run. 
@@ -20,6 +22,12 @@ Depending on the category, you might use the ``map`` command in place of ``callv
 
 **When using a map command to change campaigns, make sure it happens after the finale cutscene is triggered (all HUD elements disappear), or you will invalidate the run as the campaign won't count as completed if you do it before.**
 
+# (2022) Mike's Cycler Generator
+
+As of 2022, most of the information in this page is a bit outdated because of [Mike's campaign cycler generator](https://mikes.software/l4d2cfg). Unless you are running L4D1 or All Campaigns Legacy Solo, I strongly advise you just use this website for your cycler needs as it is far less confusing and makes it much easier to re-arrange your campaign order.
+
+To use this, simply drag the campaigns around until you have your desired order (or use one of the presets at the top of the page). Once that's done, at the bottom of the page you can click "save it". After that, follow the instructions below to put it in the correct location and make it automatically load. The instructions for binding the cycler functions to keys are also below.
+
 # How to install/use
 Once you've downloaded a cycler from releases, navigate to your game installation folder and place it in the ``cfg`` folder: for L4D2 - ``Left 4 Dead 2\left4dead2\cfg`` - or for L4D1 - ``Left 4 Dead\left4dead\cfg``. If your version's base folder is named differently or capitalized differently, that is fine. You will not have to create any folders for this, they will already exist. If they're not there, you're clearly not looking in the right place.
 
@@ -27,20 +35,32 @@ Once you've put it in there, at the top of the explorer window, click "View" and
 
 If you haven't already, create a file called ``autoexec.cfg`` (MAKE SURE FILE EXTENSIONS ARE ENABLED, OTHERWISE THIS WILL NOT WORK). Open this file in a text editor, and add ``exec CyclerFilenameHere`` where ``CyclerFilenameHere`` is the name of the .cfg file you placed in this folder (you do not have to write .cfg at the end, the game will assume .cfg by default.) After this, save and close the autoexec file. This will make the game load the cycler into memory every time the game starts up (this saves you from having to do it manually).
 
-Open the cycler you downloaded in a text editor and scroll to the bottom. At the bare minimum, you need to bind the first two aliases listed.
+## Binding the cycler functions to keys
+
+**For a cycler generated from mike's website:** In the developer console, you'll want to bind the following commands: `cycler_callvote`, `cycler_next`, `cycler_prev`, and `cycler_reset`, all to separate keys. Technically you can get away with just `cycler_callvote` and `cycler_reset`, but `cycler_next` and `cycler_prev` are for manually switching which campaign you're set to vote to in case you accidentally press the `_callvote` bind twice, or maybe you forgot to run `cycler_reset` before doing another run.
+
+For example: if you wanted to bind "b" to `cycler_callvote`, you'd write the following in console: `bind b cycler_callvote`
+
+I would suggest binding `cycler_callvote` to something that is easy to hit while moving, but not something that you would possibly accidentally hit (as that would kill your run). Additionally, make sure that whatever you bind the reset function to isn't something that you will accidentally hit.
+
+**For the premade cyclers:** Open the cycler you downloaded in a text editor and scroll to the bottom. At the bare minimum, you need to bind the first two aliases listed.
  1. The first alias votes for the next campaign, and then advances the cycler so the vote for the campaign after is ready. 
  2. The second alias votes for the campaign you start the run on, and sets the vote key back to the second campaign (**this is for resetting a run**). 
  3. The last two aliases are for if you want to move a step forward or backward in the vote arrangement, so that you can go out of order or correct a mistake. **It is strongly recommended you bind these as well so that you can't kill your run like this.**
 
-**To bind these actions to a key**, simply remove the // in front of the line, and replace YOURKEYHERE with a key of choice. For the vote alias (1st one), pick something that is accessible but not something you're going to accidentally hit. For the reset bind, pick something that is impossible to accidentally hit. For the last two, you should also pick something you're not going accidentally hit. 
+To bind these, simply remove the // in front of the line, and replace YOURKEYHERE with a key of choice. For the vote alias (1st one), pick something that is accessible but not something you're going to accidentally hit. For the reset bind, pick something that is impossible to accidentally hit. For the last two, you should also pick something you're not going accidentally hit. 
 
-If you vote to the wrong campaign, just vote again until you're on the correct one (or play and ruin the golds on your splits, your choice.)
+## Important note for the next/previous aliases:
 
-**NOTE** for the last two aliases, it will print something in chat every time you press the bind. However, chat has a cooldown, so if you repeatedly hit the key fast, it will look like it's skipping. It's not actually skipping/eating your inputs at all, so beware that you might end up trolling yourself because this.
+It will print something in chat every time you press the bind. However, chat has a cooldown, so if you repeatedly hit the key too fast, it will look like it's skipping. It's not actually skipping/eating your inputs at all, so beware that you might end up trolling yourself because this.
+
+Additionally, if you vote to the wrong campaign, just vote again until you're on the correct one (or play and ruin the golds on your splits, your choice.)
 
 # How to edit the order of a cycler
 
-In this case, I'll pretend the cycler you want to edit the order of is for main campaigns. Let's say the order goes like this:
+### NOTE: If you're using a cycler generated from mike's website, then you should just generate a new one with the desired order instead of manually editing it.
+
+For premade cyclers: In this case, I'll pretend the cycler you want to edit the order of is for main campaigns. Let's say the order goes like this:
 
 ```
 alias Campaign01 DarkCarnival;	alias Campaign01Say "say Dark Carnival selected"
@@ -111,7 +131,7 @@ Check releases for downloads.
 
 For this category, the order can be whatever you want it to be. Dead Air is recommended as first or second due to skipping the Crane event on map 2 being a pretty large timesave, but also being fairly difficult to do. Check [Routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) for deeper explanations and more information.
 
-| Order 1 (failzz 2:29:43) | Order 2 (Charlastik 2:29:xx choke) | Order 3 (Charlastik 2:38 FWR) |
+| Order 1 (failzz 2:29:43) | Order 2 (Vogeltek 2:29:xx choke)   | Order 3 (Vogeltek 2:38 FWR)   |
 |--------------------------|------------------------------------|-------------------------------|
 | The Passing              | Dead Air                           | The Passing                   |
 | Dead Air                 | The Passing                        | No Mercy                      |
@@ -140,7 +160,7 @@ Check releases for downloads.
 
 These cyclers use map commands exclusively instead of votes because on version 1.0.0.5 of L4D1, cutscenes can be skipped by using the map command to start a campaign and you save a considerable amount of time by doing so. Read the [routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) page to understand the differences between these orders.
 
-| Order 1 (Charlastik 40:27) | Order 2 (failzz 40:42) |
+| Order 1 (Vogeltek 40:27) | Order 2 (failzz 40:42) |
 |----------------------------|------------------------|
 | No Mercy                   | Death Toll             |
 | Death Toll                 | Blood Harvest          |
@@ -153,7 +173,7 @@ These cyclers will use votes, as there is no advantage to using map command over
 
 Read the [routing](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Fullgame-Routing) page to understand the differences between these orders.
 
-| Order 1 (Charlastik 55:30) | Order 2 (failzz 56:46) |
+| Order 1 (Vogeltek 55:30) | Order 2 (failzz 56:46) |
 |----------------------------|------------------------|
 | The Sacrifice              | The Sacrifice          |
 | No Mercy                   | Crash Course           |
