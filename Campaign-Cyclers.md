@@ -37,7 +37,7 @@ If you haven't already, create a file called ``autoexec.cfg`` (MAKE SURE FILE EX
 
 ## Binding the cycler functions to keys
 
-**For a cycler generated from mike's website:** In the developer console, you'll want to bind the following commands: `cycler_callvote`, `cycler_next`, `cycler_prev`, and `cycler_reset`, all to separate keys. Technically you can get away with just `cycler_callvote` and `cycler_reset`, but `cycler_next` and `cycler_prev` are for manually switching which campaign you're set to vote to in case you accidentally press the `_callvote` bind twice, or maybe you forgot to run `cycler_reset` before doing another run.
+**For a cycler generated from mike's website:** In the developer console, you'll want to bind the following commands: `cycler_callvote`, `cycler_next`, `cycler_prev`, and `cycler_reset`, all to separate keys. Technically you can get away with just `cycler_callvote` and `cycler_reset`, but `cycler_next` and `cycler_prev` are for manually switching which campaign you're set to vote to in case you accidentally press the `cycler_callvote` bind twice, or maybe you forgot to run `cycler_reset` before doing another run.
 
 For example: if you wanted to bind "b" to `cycler_callvote`, you'd write the following in console: `bind b cycler_callvote`
 
