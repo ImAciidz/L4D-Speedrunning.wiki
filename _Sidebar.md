@@ -9,7 +9,8 @@
 * [Campaign Cyclers](campaign-cyclers)
 ### Other stuff/uncategorized:
 * [Useful Console Commands](console-commands)
-* [Speedrun.com rules](rules) 
+* [Speedrun.com rules](rules)
+* [Speedrun.com rules (L4D1)](rules-l4d1)
 * [Speedtech](speedtech)
 
 
