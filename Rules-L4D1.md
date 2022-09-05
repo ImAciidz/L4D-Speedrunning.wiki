@@ -44,6 +44,7 @@ Console commands protected under "sv_cheats" are banned during the run as well a
 - `thirdpersonshoulder` ----- June 2017
 - `jointeam` ----------------- August 2017
 - `report_entities` ----------- February 2018
+- `kill` ------------------------ February 2018
 - `wait` ----------------------- March 2021
 - `-dev` launch option ------- March 2021
 
