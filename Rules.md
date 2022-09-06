@@ -56,8 +56,8 @@
 * `+mouse_menu QA`
 * `+mouse_menu Orders`
 * `+showscores`
-* `impulse 100 (flashlight)`
-* `impulse 201 (spray)`
+* `impulse 100` (flashlight)
+* `impulse 201` (spray)
 * `slot{1-10}`
 * `lastinv`
 * `invprev`
@@ -65,7 +65,7 @@
 * `go_away_from_keyboard`
 * `chooseteam`
 
-**These commands/cvars may have their values modified, and may be bound to keys and combined in aliases, including key-toggling and cycling scripts:**
+**These commands/cvars can be used/modified, and may be bound to keys and combined in aliases, including key-toggling and cycling scripts:**
 * `vote [yes/no]`
 * `callvote`
 * `volume`
@@ -74,8 +74,8 @@
 * `fov_desired` (on game versions that support it)
 * `messagemode`
 * `messagemode2`
-* `say` (?)
-* `map <map name> <difficulty>`
+* `say`
+* `map <map name> <difficulty> <mode>`
 * `cl_showpos`
 * `cl_showfps`
 * `cl_colorblind`
