@@ -25,6 +25,8 @@
 
 * You cannot change game versions mid-run, you must commit to what you started with.
 
+* Playing on Realism is allowed.
+
 ## Timing
 
 * Run time starts when any element of your HUD appears in the first map.
