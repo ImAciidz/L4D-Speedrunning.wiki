@@ -11,7 +11,7 @@ Recording demos changes slightly depending on whether you are using [SST](mikes.
 * **With SST:**
   * `record` and `stop` commands **work from the main menu**
   * Once demo recording begins, it will continue to record demos upon loading into a new server even if you go to the main menu, disconnect, etc. It will only stop if you run `stop` command, or close the game.
-  * Demo recording will not silently fail if attempting to record to a folder that doesn't exist.
+  * Attempting to record to a nonexistent folder will produce a warning in the console.
 
 SST comes prepackaged with our old version game downloads, so you only need to manually install it if you intend to run on Newest and want to take advantage of the extra features.
 
@@ -27,7 +27,7 @@ Currently if you want to run multi-campaign categories which involve disconnecti
 * Demos can be watched by using the playdemo command in the console, or by pressing Shift and F2 to open `demoui`.
 
 ## Suggested practices/binds/methods
-* Put `record speedrun` in your `autoexec.cfg` (located in left4dead2/cfg) - `this would require SST to be loaded automatically in order for it to work`. This will automatically queue demo recording to start upon loading into the map.
+* Put `record speedrun` in your `autoexec.cfg` (located in left4dead2/cfg) - **this will require SST to be loaded automatically in order for it to work.** This will automatically queue demo recording to start upon loading into the map.
 * Have a general bind for recording demos. For example, `bind backspace "record speedrun"` - this is redundant if you put `record speedrun` in your autoexec and don't ever intentionally run `stop` while playing.
 * Have another bind that calls a restart vote and also restarts demo recording.
   * For example, `bind 0 "stop; callvote restartgame; record speedrun"`
