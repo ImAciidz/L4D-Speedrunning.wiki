@@ -1,9 +1,13 @@
 ## Submission/Proof Requirements
-* **ALL RUNS** require proof in the form of suitable video (with audio). Video must be recorded as you play (not demo playback) and be uncut for the duration of run time. The submission video must contain mostly the speedrun itself (some extra footage is fine, but a whole livestream is not).
+* **ALL RUNS require proof in the form of demo files AND suitable video (with game audio)**.
 
-* **As of January 1 2022, ALL PC RUNS must have demo proof in addition to video.** For co-op, all players in the run must record and link their zipped demos in the submission. It is highly advised that you install [SST](https://mikes.software/sst/) which overrides the ingame demo recording function to continuously record demos even when switching servers or using the main menu (provided you started recording in the first place). A demo recording tutorial for this game can be found [here](https://www.youtube.com/watch?v=xC7AEO644yM)
+*  Video must be recorded as you play (not demo playback) and be uncut for the duration of run time. The submission video must contain mostly the speedrun itself (some extra footage is fine, but a whole livestream/session of attempts is not). Game audio must be clear enough to confirm that no addons or modifications were used. **Video must be hosted on a permanent platform, such as YouTube or as a Twitch highlight**. A Twitch VOD is not acceptable as it will expire.
 
-* Game audio must be clear enough to confirm that no addons or modifications were used. **Video must be hosted on a permanent platform, such as YouTube or as a Twitch highlight**. A Twitch VOD is not acceptable as it will expire.
+* **As of January 1 2022, ALL PC RUNS must have demo proof in addition to video.** For co-op, all players in the run must record and link their zipped demos in the submission. It is highly advised that you install [SST](https://mikes.software/sst/) which adds some functions to make demo recording easier (and is required for certain categories). **Demo recording must begin BEFORE you take control on the first level of the run, and demos must be recording at all times you are loaded into a level for the entire duration of the run. If you need to go to the main menu or run the `map` command at any point during a multi-campaign run, you need SST in order for the run to be valid.** Click [HERE]() for a guide on recording demos, and an explanation of the extra features that SST offers for demo recording.
+
+* **ALL ADDONS AND MODIFICATIONS TO THE GAME OF ANY KIND** (outside of config/autoexec) **ARE BANNED FROM USE.** This includes **ANY** kind of textures, reskins, changes to audio, **autobhop scripts**, null movement/null cancelling scripts, macros, etc. Custom crosshairs are allowed as long as they are done externally (RTSS, HudSight, mike's xhair program, etc.)
+
+* **KEYBINDS AND ALLOWED COMMANDS follow specific rules which you can find at the bottom of this rules page.**
 
 * **All co-op runs must be played on a local server** (via lobby or map command), and the submitted perspective must be of the host, or whoever loads first. Co-op runs can be completed with any number of 2, 3 or 4 players. Only players who were present at the start of the run and completed at least one whole campaign can be credited in the record.
 
@@ -15,11 +19,9 @@
 
 ## Gameplay Requirements
 
-* **All addons and modifications to the game files of any kind (outside of config/autoexec) are banned from use.** This includes any kind of textures, reskins, changes to audio, autojump scripts, etc. Null movement/null cancelling is banned.
-
 * For runs that have multiple campaigns, they can be played in any order you'd like, but each campaign must be played in a single, unbroken instance, from its first map to its last. 
 
-* A campaign's finale must fade to black (when the cutscene begins) to count as completed. An incomplete campaign will invalidate a run.
+* In order for a campaign to be considered completed, all HUD elements must disappear upon entering the escape vehicle in a finale. An incomplete campaign will invalidate a run.
 
 * You cannot change game versions mid-run, you must commit to what you started with.
 
@@ -29,39 +31,78 @@
 
 * Ends on the last frame any element of your HUD can be seen during the escape in the final map.
 
-* Entering the rescue during the finale of each campaign must fade to a completely black screen (no HUD elements) to count as completed, when the finale cutscene begins.
-
 * For runs starting on No Mercy, time starts when you enter first-person view.
 
 * It is not required to show a timer for a valid submission, unobstructed gameplay is all you need.
 
 * A tutorial on how to calculate a without loads time manually is available in the "Guides" section.
 
-## Banned Commands
-Console commands protected under "sv_cheats" are banned during the run as well as the following:
+## Keybinds/Commands
 
-- `z_difficulty`
-- `changelevel` -------------- December 27th 2016
-- `kick` ----------------------- April 19th 2015
-- `thirdpersonshoulder` ----- June 2017
-- `jointeam` ----------------- August 2017
-- `report_entities` ----------- February 2018
-- `wait` ----------------------- March 2021
-- `-dev` launch option ------- March 2021
+**These commands may be bound to any number of keys, but must be bound directly, not as part of an alias or with other commands on the same key:**
+* `+forward`
+* `+back`
+* `+moveleft`
+* `+moveright`
+* `+jump`
+* `+duck`
+* `+speed`
+* `+attack`
+* `+attack2`
+* `+zoom`
+* `+use`
+* `+reload`
+* `+voicerecord`
+* `+mouse_menu QA`
+* `+mouse_menu Orders`
+* `+showscores`
+* `impulse 100 (flashlight)`
+* `impulse 201 (spray)`
+* `slot{1-10}`
+* `lastinv`
+* `invprev`
+* `invnext`
+* `go_away_from_keyboard`
+* `chooseteam`
 
-## Command Whitelist
-The following console commands are allowed:
+**These commands/cvars may have their values modified, and may be bound to keys and combined in aliases, including key-toggling and cycling scripts:**
+* `vote [yes/no]`
+* `callvote`
+* `volume`
+* `snd_musicvolume`
+* `cl_viewmodelfovsurvivor` (on game versions that support it)
+* `fov_desired` (on game versions that support it)
+* `messagemode`
+* `messagemode2`
+* `say` (?)
+* `map <map name> <difficulty>`
+* `cl_showpos`
+* `cl_showfps`
+* `cl_colorblind`
+* `cl_glow_*`
+* `cl_crosshair_*`
+* `cl_interp`
+* `cl_interp_ratio`
+* `cl_cmdrate`
+* `cl_updaterate`
+* `net_graph`
+* `fps_max`
+* `sensitivity`
+* `snd_mixahead`
+* `cc_predisplay_time`
+* `cc_linger_time`
 
-- `map` (along with `map mapname easy` to start the server on a set difficulty - using easy as an example) 
-- `cl_viewmodelfovsurvivor` 
-- `cl_glow` commands (for highlights) 
-- `cl_crosshair` commands 
-- `cl_interp` & `cl_interp_ratio`, `cl_updaterate` & `cl_cmdrate` 
-- `cl_showpos` 
-- `r_cleardecals` 
-- `callvote` (to change difficulty, and change campaigns. Cannot use the exploit to kick bots with this command)
-- `snd_mixahead`
-- `volume` and `snd_musicvolume`
-- `cc_predisplay_time` & `cc_linger_time`
+**All other commands should be assumed to be *banned*. For the avoidance of doubt, using any of these commands is sure to get your run rejected:**
+* `sv_cheats 1` (must be 0), or any command/variable/game state requiring `sv_cheats`
+* `developer`
+* `z_difficulty`
+* `kick`
+* `kill`
+* `wait`
+* `thirdpersonshoulder`
+* `changelevel`
+* `jointeam`
 
-For any other commands, ask a verifier or moderator, preferably through the Discord linked on the sidebar.
+**This banned list is not exhaustive, only the *whitelisted* commands above are allowed.**
+
+**If you feel something is missing from the whitelist, or wish to seek clarification, please contact a moderator through the Discord server.**
