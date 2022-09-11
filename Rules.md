@@ -3,11 +3,11 @@
 
 *  Video must be recorded as you play (not demo playback) and be uncut for the duration of run time. The submission video must contain mostly the speedrun itself (some extra footage is fine, but a whole livestream/session of attempts is not). Game audio must be clear enough to confirm that no addons or modifications were used. **Video must be hosted on a permanent platform, such as YouTube or as a Twitch highlight**. A Twitch VOD is not acceptable as it will expire.
 
-* **As of January 1 2022, ALL PC RUNS must have demo proof in addition to video.** For co-op, all players in the run must record and link their zipped demos in the submission. It is highly advised that you install [SST](https://mikes.software/sst/) which adds some functions to make demo recording easier (and is required for certain categories). **Demo recording must begin BEFORE you take control on the first level of the run, and demos must be recording at all times you are loaded into a level for the entire duration of the run. If you need to go to the main menu or run the `map` command at any point during a multi-campaign run, you need SST in order for the run to be valid.** Click [HERE]() for a guide on recording demos, and an explanation of the extra features that SST offers for demo recording.
+* **As of January 1 2022, ALL PC RUNS must have demo proof in addition to video.** For co-op, all players in the run must record and link their zipped demos in the submission. It is highly advised that you install [SST](https://mikes.software/sst/) which adds some functions to make demo recording easier (and is required for certain categories). **Demo recording must begin BEFORE you take control on the first level of the run, and demos must be recording at all times you are loaded into a level for the entire duration of the run. If you need to go to the main menu or run the `map` command at any point during a multi-campaign run, you need SST in order for the run to be valid.** Click [HERE](https://github.com/ImAciidz/L4D-Speedrunning/wiki/Demos) for a guide on recording demos, and an explanation of the extra features that SST offers for demo recording.
 
-* **ALL ADDONS AND MODIFICATIONS TO THE GAME OF ANY KIND** (outside of config/autoexec) **ARE BANNED FROM USE.** This includes **ANY** kind of textures, reskins, changes to audio, **autobhop scripts**, null movement/null cancelling scripts, macros, etc. Custom crosshairs are allowed as long as they are done externally (RTSS, HudSight, mike's xhair program, etc.)
+* **ALL ADDONS AND MODIFICATIONS TO THE GAME OF ANY KIND** (outside of config/autoexec) **ARE BANNED FROM USE.** This includes **ANY** kind of textures, reskins, changes to audio, **autojump (autobhop) scripts**, null movement/null cancelling scripts, macros, etc. Custom crosshairs are allowed as long as they are done externally (RTSS, HudSight, mike's xhair program, etc.)
 
-* **KEYBINDS AND ALLOWED COMMANDS follow specific rules which you can find at the bottom of this rules page.**
+* **AS OF SEPTEMBER XX 2022, KEYBINDS AND ALLOWED COMMANDS follow specific rules which you can find at the bottom of this rules page.**
 
 * **All co-op runs must be played on a local server** (via lobby or map command), and the submitted perspective must be of the host, or whoever loads first. Co-op runs can be completed with any number of 2, 3 or 4 players. Only players who were present at the start of the run and completed at least one whole campaign can be credited in the record.
 
@@ -94,8 +94,8 @@
 * `cc_predisplay_time`
 * `cc_linger_time`
 
-**All other commands should be assumed to be *banned*. For the avoidance of doubt, using any of these commands is sure to get your run rejected:**
-* `sv_cheats 1` (must be 0), or any command/variable/game state requiring `sv_cheats`
+**All other commands should be assumed to be *banned*. For the avoidance of doubt, using these commands, or changing them from default/game-controlled values is sure to get your run rejected:**
+* `sv_cheats`, or any command/variable/game state requiring `sv_cheats`
 * `developer`
 * `z_difficulty`
 * `kick`
@@ -108,3 +108,5 @@
 **This banned list is not exhaustive, only the *whitelisted* commands above are allowed.**
 
 **If you feel something is missing from the whitelist, or wish to seek clarification, please contact a moderator through the Discord server.**
+
+[RULES CHANGELOG](https://www.speedrun.com/l4d2/thread/acuoh) 
