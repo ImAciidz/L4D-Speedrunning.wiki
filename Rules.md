@@ -68,6 +68,7 @@
 * `chooseteam`
 
 **These commands/cvars can be used/modified, and may be bound to keys and combined in aliases, including key-toggling and cycling scripts:**
+* `bind`
 * `vote [yes/no]`
 * `callvote`
 * `volume`
