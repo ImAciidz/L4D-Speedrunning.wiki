@@ -1,5 +1,5 @@
 # Initial Setup Guide
-
+# AS OF SEPTEMBER 2022 THIS IS VERY OUTDATED. CHECK OUT THIS VIDEO INSTEAD WHICH IS SLIGHTLY OUTDATED, BUT IS PRETTY MUCH FINE: https://youtu.be/UcTJUwP_g-U
 ## ⚠ IMPORTANT INFO - READ ⚠
 * **Read everything on this page. Most, if not all common questions will be answered.**
 * **You can not and will not be VAC banned for using an old version.**
