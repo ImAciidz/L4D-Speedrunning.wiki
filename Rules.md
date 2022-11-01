@@ -112,6 +112,7 @@
 * `snd_mixahead`
 * `snd_musicvolume`
 * `volume`
+* `sv_lan`
 
 **A note on cl_fullupdate:**
 * There currently exists a bug in the game (only confirmed to exist on the newest patch as of November 2022, and possibly 2.2.0.3) where FPS will suddenly drop drastically, sounds will stop playing, and the game will eventually crash given enough time. This was previously bypassed/fixed by recording a demo (which triggers a "full update"), but now that demo recording is required to be uninterrupted for the entire duration of the run, this "fix" is no longer usable. As a result, we have removed cheat protection from cl_fullupdate in SST v0.5. **You are ONLY permitted to use the command if you are experiencing this bug; people found to be using the command for any other reason, whether it be intentional, accidental, or otherwise - are subject to having their run get rejected at the discretion of the mod team.** An example of this bug can be found HERE (link a video or clip ideally).
