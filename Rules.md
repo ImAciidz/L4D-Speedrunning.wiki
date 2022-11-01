@@ -7,9 +7,9 @@
 
 * **ALL ADDONS AND MODIFICATIONS TO THE GAME OF ANY KIND** (outside of config/autoexec) **ARE BANNED FROM USE.** This includes **ANY** kind of textures, reskins, changes to audio, **autojump (autobhop) scripts**, null movement/null cancelling scripts, macros, etc. Custom crosshairs are allowed as long as they are done externally (RTSS, HudSight, mike's xhair program, etc.)
 
-* **AS OF SEPTEMBER XX 2022, KEYBINDS AND ALLOWED COMMANDS follow specific rules which you can find at the bottom of this rules page.**
+* **AS OF NOVEMBER XX 2022, KEYBINDS AND ALLOWED COMMANDS follow specific rules which you can find at the bottom of this rules page.**
 
-* **All co-op runs must be played on a local server** (via lobby or map command), and the submitted perspective must be of the host, or whoever loads first. Co-op runs can be completed with any number of 2, 3 or 4 players. Only players who were present at the start of the run and completed at least one whole campaign can be credited in the record.
+* **All co-op runs must be played on a local server** (via lobby or `map` command), and the submitted perspective must be of the host, or whoever loads first. Co-op runs can be completed with any number of 2, 3 or 4 players. Only players who were present at the start of the run and completed at least one whole campaign can be credited in the record.
 
 * You must keep the red "4" loading icon in the top right unobstructed during loading screens, and should capture the mouse cursor for accurate load removal.
 
@@ -66,19 +66,29 @@
 * `invnext`
 * `go_away_from_keyboard`
 * `chooseteam`
+* `toggle_duck`
+* `cl_fullupdate` - **SEE BELOW**
 
-**These commands/cvars can be used/modified, and may be bound to keys and combined in aliases, including key-toggling and cycling scripts:**
+**These commands can be used, and may be bound to keys and combined in aliases, including key-toggling and cycling scripts:**
 * `bind`
-* `vote [yes/no]`
+* `Vote [Yes/No]`
 * `callvote`
+* `messagemode`
+* `messagemode2`
+* `say`
+* `say_team`
+* `motd`
+* `map <map name> <difficulty> <mode>`
+* `rate`
+* `jpeg`
+* `screenshot`
+* `setinfo name <name>`
+
+**These cvars can be modified, and may be bound to keys and combined in aliases, including key-toggling and cycling scripts:**
 * `volume`
 * `snd_musicvolume`
 * `cl_viewmodelfovsurvivor` (on game versions that support it)
 * `fov_desired` (on game versions that support it)
-* `messagemode`
-* `messagemode2`
-* `say`
-* `map <map name> <difficulty> <mode>`
 * `cl_showpos`
 * `cl_showfps`
 * `cl_colorblind`
@@ -92,8 +102,19 @@
 * `fps_max`
 * `sensitivity`
 * `snd_mixahead`
+* `snd_STUFFTOBEFOUND`
+* `m_ commands`
 * `cc_predisplay_time`
 * `cc_linger_time`
+* `cc_anything_else_we_forgot_kappa`
+* `closecaption`
+* `demo_*`
+* `name`
+* `engine_no_focus_sleep`
+* `con_fiter*`
+
+**A note on cl_fullupdate:**
+* There currently exists a bug in the game (only confirmed to exist on the newest patch as of November 2022, and possibly 2.2.0.3) where FPS will suddenly drop drastically, sounds will stop playing, and the game will eventually crash given enough time. This was previously bypassed/fixed by recording a demo (which triggers a "full update"), but now that demo recording is required to be uninterrupted for the entire duration of the run, this "fix" is no longer usable. As a result, we have removed cheat protection from cl_fullupdate in SST v0.5. **You are ONLY permitted to use the command if you are experiencing this bug; people found to be using the command for any other reason, whether it be intentional, accidental, or otherwise - are subject to having their run get rejected at the discretion of the mod team.** An example of this bug can be found HERE (link a video or clip ideally).
 
 **All other commands should be assumed to be *banned*. For the avoidance of doubt, using these commands, or changing them from default/game-controlled values is sure to get your run rejected:**
 * `sv_cheats`, or any command/variable/game state requiring `sv_cheats`
@@ -105,9 +126,19 @@
 * `thirdpersonshoulder`
 * `changelevel`
 * `jointeam`
+* `mp_*`
+* `sv_*`
+* `director_*`
+* `z_*`
+* `sb_*`
+* `nb_*`
+* `nav_*`
+* `script*`
 
 **This banned list is not exhaustive, only the *whitelisted* commands above are allowed.**
 
 **If you feel something is missing from the whitelist, or wish to seek clarification, please contact a moderator through the Discord server.**
+
+**Attempts to abuse any potential loopholes in this white/blacklist (or the rest of the rules in general) will be dealt with at the discretion of the mod team.**
 
 [RULES CHANGELOG](https://www.speedrun.com/l4d2/thread/acuoh) 
