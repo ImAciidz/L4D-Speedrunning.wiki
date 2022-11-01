@@ -42,76 +42,76 @@
 ## Keybinds/Commands
 
 **These commands may be bound to any number of keys, but must be bound directly, not as part of an alias or with other commands on the same key:**
-* `+forward`
+* `+attack2`
+* `+attack`
 * `+back`
+* `+duck`
+* `+forward`
+* `+jump`
+* `+mouse_menu Orders`
+* `+mouse_menu QA`
 * `+moveleft`
 * `+moveright`
-* `+jump`
-* `+duck`
-* `+speed`
-* `+attack`
-* `+attack2`
-* `+zoom`
-* `+use`
 * `+reload`
-* `+voicerecord`
-* `+mouse_menu QA`
-* `+mouse_menu Orders`
 * `+showscores`
+* `+speed`
+* `+use`
+* `+voicerecord`
+* `+zoom`
+* `chooseteam`
+* `cl_fullupdate` - **SEE NOTE AT BOTTOM OF THE RULES**
+* `go_away_from_keyboard`
 * `impulse 100` (flashlight)
 * `impulse 201` (spray)
-* `slot{1-10}`
-* `lastinv`
-* `invprev`
 * `invnext`
-* `go_away_from_keyboard`
-* `chooseteam`
+* `invprev`
+* `lastinv`
+* `slot{1-10}`
 * `toggle_duck`
-* `cl_fullupdate` - **SEE BELOW**
 
 **These commands can be used, and may be bound to keys and combined in aliases, including key-toggling and cycling scripts:**
 * `bind`
-* `Vote [Yes/No]`
 * `callvote`
-* `messagemode`
-* `messagemode2`
-* `say`
-* `say_team`
-* `motd`
-* `map <map name> <difficulty> <mode>`
-* `rate`
 * `jpeg`
+* `map <map name> <difficulty> <mode>`
+* `messagemode2`
+* `messagemode`
+* `motd`
+* `rate`
+* `say_team`
+* `say`
 * `screenshot`
 * `setinfo name <name>`
+* `Vote [Yes/No]`
 
 **These cvars can be modified, and may be bound to keys and combined in aliases, including key-toggling and cycling scripts:**
-* `volume`
-* `snd_musicvolume`
-* `cl_viewmodelfovsurvivor` (on game versions that support it)
-* `fov_desired` (on game versions that support it)
-* `cl_showpos`
-* `cl_showfps`
-* `cl_colorblind`
-* `cl_glow_*`
-* `cl_crosshair_*`
-* `cl_interp`
-* `cl_interp_ratio`
-* `cl_cmdrate`
-* `cl_updaterate`
-* `net_graph`
-* `fps_max`
-* `sensitivity`
-* `snd_mixahead`
-* `snd_STUFFTOBEFOUND`
-* `m_ commands`
-* `cc_predisplay_time`
-* `cc_linger_time`
 * `cc_anything_else_we_forgot_kappa`
+* `cc_linger_time`
+* `cc_predisplay_time`
+* `cl_cmdrate`
+* `cl_colorblind`
+* `cl_crosshair_*`
+* `cl_glow_*`
+* `cl_interp_ratio`
+* `cl_interp`
+* `cl_showfps`
+* `cl_showpos`
+* `cl_updaterate`
+* `cl_viewmodelfovsurvivor` (on game versions that support it)
 * `closecaption`
-* `demo_*`
-* `name`
-* `engine_no_focus_sleep`
 * `con_fiter*`
+* `demo_*`
+* `engine_no_focus_sleep`
+* `fov_desired` (on game versions that support it)
+* `fps_max`
+* `m_ commands`
+* `name`
+* `net_graph`
+* `sensitivity`
+* `snd_STUFFTOBEFOUND`
+* `snd_mixahead`
+* `snd_musicvolume`
+* `volume`
 
 **A note on cl_fullupdate:**
 * There currently exists a bug in the game (only confirmed to exist on the newest patch as of November 2022, and possibly 2.2.0.3) where FPS will suddenly drop drastically, sounds will stop playing, and the game will eventually crash given enough time. This was previously bypassed/fixed by recording a demo (which triggers a "full update"), but now that demo recording is required to be uninterrupted for the entire duration of the run, this "fix" is no longer usable. As a result, we have removed cheat protection from cl_fullupdate in SST v0.5. **You are ONLY permitted to use the command if you are experiencing this bug; people found to be using the command for any other reason, whether it be intentional, accidental, or otherwise - are subject to having their run get rejected at the discretion of the mod team.** An example of this bug can be found HERE (link a video or clip ideally).
